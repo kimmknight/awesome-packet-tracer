@@ -34,6 +34,7 @@ The built-in help is really just a static website of HTML files built into the A
 
 ## Labs
 
+- [CCNA Packet Tracer Labs](https://github.com/netpilot-labs/ccna-packet-tracer-labs) - Free PKT labs for CCNA 200-301 v2.0 and v1.1. Each lab has a start file, the solution and a broken version to troubleshoot, checked in Packet Tracer 9.0.1.
 - [CCNAv7 labs](https://github.com/GibJaf/CCNAv7) - Contains all the CCNAv7 packet tracer and lab activities in the course (mostly PKA, some PKT).
 - [des1-gner Cisco Packet Tracer labs](https://github.com/des1-gner/Cisco-Packet-Tracer) - A huge selection of PKA and PKT lab files.
 - [PacketTracerNetwork.com](https://www.packettracernetwork.com/labs/packettracerlabs.html)  - About 20 PKA labs covering basic routing/switching, VPN, ASA devices, and WLAN w/ RADIUS.
